@@ -148,6 +148,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0268-missing-number) |
+| [0445-add-two-numbers-ii](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0445-add-two-numbers-ii) |
 ## String
 |  |
 | ------- |
@@ -172,6 +173,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0203-remove-linked-list-elements) |
+| [0445-add-two-numbers-ii](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0445-add-two-numbers-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0876-middle-of-the-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -193,4 +195,8 @@
 |  |
 | ------- |
 | [1408-string-matching-in-an-array](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/1408-string-matching-in-an-array) |
+## Stack
+|  |
+| ------- |
+| [0445-add-two-numbers-ii](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0445-add-two-numbers-ii) |
 <!---LeetCode Topics End-->
