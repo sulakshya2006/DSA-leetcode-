@@ -27,6 +27,7 @@
 | [0493-reverse-pairs](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0493-reverse-pairs) |
 | [0500-keyboard-row](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0500-keyboard-row) |
 | [0560-subarray-sum-equals-k](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0560-subarray-sum-equals-k) |
+| [0724-find-pivot-index](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0724-find-pivot-index) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1408-string-matching-in-an-array](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/1408-string-matching-in-an-array) |
 ## Hash Table
@@ -60,6 +61,7 @@
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0560-subarray-sum-equals-k) |
+| [0724-find-pivot-index](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0724-find-pivot-index) |
 ## Dynamic Programming
 |  |
 | ------- |
