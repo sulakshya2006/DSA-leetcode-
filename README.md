@@ -150,6 +150,7 @@
 | ------- |
 | [0231-power-of-two](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0268-missing-number) |
+| [0326-power-of-three](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0326-power-of-three) |
 | [0445-add-two-numbers-ii](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0445-add-two-numbers-ii) |
 ## String
 |  |
@@ -190,6 +191,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0021-merge-two-sorted-lists) |
 | [0203-remove-linked-list-elements](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0203-remove-linked-list-elements) |
 | [0231-power-of-two](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0326-power-of-three) |
 ## Sliding Window
 |  |
 | ------- |
