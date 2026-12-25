@@ -30,6 +30,7 @@
 | [0724-find-pivot-index](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0724-find-pivot-index) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1408-string-matching-in-an-array](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/1408-string-matching-in-an-array) |
+| [2094-finding-3-digit-even-numbers](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/2094-finding-3-digit-even-numbers) |
 ## Hash Table
 |  |
 | ------- |
@@ -48,6 +49,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0500-keyboard-row](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0500-keyboard-row) |
 | [0560-subarray-sum-equals-k](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0560-subarray-sum-equals-k) |
+| [2094-finding-3-digit-even-numbers](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/2094-finding-3-digit-even-numbers) |
 ## Union-Find
 |  |
 | ------- |
@@ -79,6 +81,7 @@
 | [0268-missing-number](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0414-third-maximum-number) |
+| [2094-finding-3-digit-even-numbers](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/2094-finding-3-digit-even-numbers) |
 ## Counting
 |  |
 | ------- |
@@ -192,6 +195,7 @@
 | [0203-remove-linked-list-elements](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0203-remove-linked-list-elements) |
 | [0231-power-of-two](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0326-power-of-three) |
+| [2094-finding-3-digit-even-numbers](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/2094-finding-3-digit-even-numbers) |
 ## Sliding Window
 |  |
 | ------- |
@@ -204,4 +208,8 @@
 |  |
 | ------- |
 | [0445-add-two-numbers-ii](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0445-add-two-numbers-ii) |
+## Enumeration
+|  |
+| ------- |
+| [2094-finding-3-digit-even-numbers](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/2094-finding-3-digit-even-numbers) |
 <!---LeetCode Topics End-->
