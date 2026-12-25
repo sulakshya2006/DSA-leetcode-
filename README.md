@@ -148,12 +148,14 @@
 | [0136-single-number](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0342-power-of-four) |
 ## Math
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0342-power-of-four) |
 | [0445-add-two-numbers-ii](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0445-add-two-numbers-ii) |
 ## String
 |  |
@@ -195,6 +197,7 @@
 | [0203-remove-linked-list-elements](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0203-remove-linked-list-elements) |
 | [0231-power-of-two](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0342-power-of-four) |
 | [2094-finding-3-digit-even-numbers](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/2094-finding-3-digit-even-numbers) |
 ## Sliding Window
 |  |
