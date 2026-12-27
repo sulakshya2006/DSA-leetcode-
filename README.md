@@ -160,6 +160,7 @@
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0020-valid-parentheses) |
 | [0500-keyboard-row](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0500-keyboard-row) |
 | [1408-string-matching-in-an-array](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/1408-string-matching-in-an-array) |
 ## Depth-First Search
@@ -210,9 +211,14 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0020-valid-parentheses) |
 | [0445-add-two-numbers-ii](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0445-add-two-numbers-ii) |
 ## Enumeration
 |  |
 | ------- |
 | [2094-finding-3-digit-even-numbers](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/2094-finding-3-digit-even-numbers) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
