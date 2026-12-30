@@ -25,6 +25,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0463-island-perimeter](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0463-island-perimeter) |
 | [0493-reverse-pairs](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0493-reverse-pairs) |
+| [0496-next-greater-element-i](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0500-keyboard-row) |
 | [0560-subarray-sum-equals-k](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0724-find-pivot-index) |
@@ -47,6 +48,7 @@
 | [0268-missing-number](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0500-keyboard-row) |
 | [0560-subarray-sum-equals-k](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0560-subarray-sum-equals-k) |
 | [2094-finding-3-digit-even-numbers](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/2094-finding-3-digit-even-numbers) |
@@ -214,6 +216,7 @@
 | [0020-valid-parentheses](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0155-min-stack) |
 | [0445-add-two-numbers-ii](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0445-add-two-numbers-ii) |
+| [0496-next-greater-element-i](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0496-next-greater-element-i) |
 ## Enumeration
 |  |
 | ------- |
@@ -226,4 +229,8 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0155-min-stack) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
