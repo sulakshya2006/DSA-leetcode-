@@ -27,6 +27,7 @@
 | [0493-reverse-pairs](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0500-keyboard-row) |
+| [0503-next-greater-element-ii](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0724-find-pivot-index) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -217,6 +218,7 @@
 | [0155-min-stack](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0155-min-stack) |
 | [0445-add-two-numbers-ii](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0503-next-greater-element-ii) |
 ## Enumeration
 |  |
 | ------- |
@@ -233,4 +235,5 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
