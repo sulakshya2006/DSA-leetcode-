@@ -29,6 +29,7 @@
 | [0500-keyboard-row](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0500-keyboard-row) |
 | [0503-next-greater-element-ii](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0560-subarray-sum-equals-k) |
+| [0628-maximum-product-of-three-numbers](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0628-maximum-product-of-three-numbers) |
 | [0724-find-pivot-index](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0724-find-pivot-index) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1408-string-matching-in-an-array](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/1408-string-matching-in-an-array) |
@@ -84,6 +85,7 @@
 | [0268-missing-number](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0414-third-maximum-number) |
+| [0628-maximum-product-of-three-numbers](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0628-maximum-product-of-three-numbers) |
 | [2094-finding-3-digit-even-numbers](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/2094-finding-3-digit-even-numbers) |
 ## Counting
 |  |
@@ -161,6 +163,7 @@
 | [0326-power-of-three](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0342-power-of-four) |
 | [0445-add-two-numbers-ii](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0445-add-two-numbers-ii) |
+| [0628-maximum-product-of-three-numbers](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0628-maximum-product-of-three-numbers) |
 ## String
 |  |
 | ------- |
