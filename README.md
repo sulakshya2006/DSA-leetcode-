@@ -156,6 +156,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0342-power-of-four) |
@@ -236,4 +237,12 @@
 | ------- |
 | [0496-next-greater-element-i](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0503-next-greater-element-ii) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
