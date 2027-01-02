@@ -152,6 +152,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0029-divide-two-integers) |
 | [0136-single-number](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0268-missing-number) |
@@ -159,6 +160,7 @@
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0029-divide-two-integers) |
 | [0202-happy-number](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/sulakshya2006/DSA-leetcode-/tree/master/0258-add-digits) |
